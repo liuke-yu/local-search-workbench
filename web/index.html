@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本地检索工作台</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">本地检索工作台</div>
+
+  <div class="searchbox">
+    <input id="q" type="text" placeholder="输入关键词，回车检索（支持中文两字词）" autocomplete="off" spellcheck="false">
+    <button id="btnSearch" title="检索 (Enter)">检索</button>
+  </div>
+
+  <div class="rootsel">
+    <button class="rootbtn" id="rootBtn">资料根目录 ▾</button>
+    <div class="dropdown hidden" id="rootMenu"></div>
+  </div>
+
+  <select id="extFilter" title="类型筛选">
+    <option value="">全部类型</option>
+    <option value="pdf">PDF</option>
+    <option value="docx,doc">Word</option>
+    <option value="xlsx,xls">Excel</option>
+    <option value="pptx,ppt">PPT</option>
+    <option value="dwg">CAD 图纸</option>
+  </select>
+
+  <div class="status" id="status">就绪</div>
+</header>
+
+<main class="layout">
+  <aside class="col col-results">
+    <div class="colhead" id="resHead">尚未检索</div>
+    <div class="reslist" id="results"></div>
+  </aside>
+
+  <section class="col col-preview">
+    <div class="preview-toolbar" id="pvToolbar"></div>
+    <div class="preview-body" id="preview">
+      <div class="empty">在左侧选择一条结果，这里显示命中位置</div>
+    </div>
+  </section>
+
+  <aside class="col col-info">
+    <div id="info"><div class="empty">—</div></div>
+  </aside>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>

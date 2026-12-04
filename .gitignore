@@ -1,0 +1,30 @@
+# ---- 运行时数据（体积大且含本机路径，绝不入库）----
+data/
+logs/
+build/
+dist/
+_trial/
+
+# ---- 内部开发记录：含本机路径与真实项目名，不公开 ----
+docs/
+
+# ---- 本机网络修复脚本，与项目无关 ----
+fix-github-dns.bat
+
+# ---- Python ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- 早期遗留：pdf.js 已不再使用（高亮改由后端字符框返回）----
+web/vendor/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.log
